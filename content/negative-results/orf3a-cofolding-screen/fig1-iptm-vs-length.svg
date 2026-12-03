@@ -1,0 +1,80 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 420' role='img' aria-label='ipTM against partner length for 48 human partners of SARS-CoV-2 ORF3a' font-family='Inter, ui-sans-serif, system-ui, sans-serif' font-size='12'>
+<rect width='760' height='420' fill='none'/>
+<text x='24' y='32' font-size='17' fill='#1f2937'>ipTM is a length ranking, not a partner ranking</text>
+<text x='24' y='56' fill='#5f7a6c'>ipTM falls 0.16 per 10&#215; partner length (r = -0.54); known partners lie inside the random cloud.</text>
+<circle cx='498' cy='29' r='6' fill='#154734'/><text x='510' y='33' fill='#1f2937'>known partners (13)</text>
+<circle cx='642' cy='29' r='5' fill='#aab4b0'/><text x='653' y='33' fill='#1f2937'>random (35)</text>
+<line x1='66.0' x2='736.0' y1='332.6' y2='332.6' stroke='#e5e7eb'/>
+<text x='56.0' y='336.6' text-anchor='end' fill='#5f7a6c'>0.2</text>
+<line x1='66.0' x2='736.0' y1='283.2' y2='283.2' stroke='#e5e7eb'/>
+<text x='56.0' y='287.2' text-anchor='end' fill='#5f7a6c'>0.3</text>
+<line x1='66.0' x2='736.0' y1='233.9' y2='233.9' stroke='#e5e7eb'/>
+<text x='56.0' y='237.9' text-anchor='end' fill='#5f7a6c'>0.4</text>
+<line x1='66.0' x2='736.0' y1='184.6' y2='184.6' stroke='#e5e7eb'/>
+<text x='56.0' y='188.6' text-anchor='end' fill='#5f7a6c'>0.5</text>
+<line x1='66.0' x2='736.0' y1='135.3' y2='135.3' stroke='#e5e7eb'/>
+<text x='56.0' y='139.3' text-anchor='end' fill='#5f7a6c'>0.6</text>
+<line x1='66.0' x2='736.0' y1='86.0' y2='86.0' stroke='#e5e7eb'/>
+<text x='56.0' y='90.0' text-anchor='end' fill='#5f7a6c'>0.7</text>
+<line x1='66.0' x2='736.0' y1='372' y2='372' stroke='#9ca3af'/>
+<text x='130.5' y='392' text-anchor='middle' fill='#5f7a6c'>100</text>
+<text x='315.8' y='392' text-anchor='middle' fill='#5f7a6c'>300</text>
+<text x='518.9' y='392' text-anchor='middle' fill='#5f7a6c'>1,000</text>
+<text x='704.1' y='392' text-anchor='middle' fill='#5f7a6c'>3,000</text>
+<line x1='66.0' y1='160.6' x2='736.0' y2='297.8' stroke='#8e9a95' stroke-width='2' stroke-dasharray='6 5'/>
+<circle cx='97.1' cy='124.5' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>UQCRQ: 82 aa, ipTM 0.622 (random)</title></circle>
+<circle cx='114.6' cy='102.3' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>UQCRHL: 91 aa, ipTM 0.667 (random)</title></circle>
+<circle cx='135.5' cy='142.2' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>KCNE3: 103 aa, ipTM 0.586 (random)</title></circle>
+<circle cx='141.9' cy='254.3' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>RFPL3S: 107 aa, ipTM 0.359 (random)</title></circle>
+<circle cx='158.4' cy='180.9' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>IGHV4-61: 118 aa, ipTM 0.508 (random)</title></circle>
+<circle cx='168.2' cy='140.1' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>TRMT112: 125 aa, ipTM 0.590 (random)</title></circle>
+<circle cx='225.9' cy='256.5' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>TPPP3: 176 aa, ipTM 0.354 (random)</title></circle>
+<circle cx='249.9' cy='163.4' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>RAB29: 203 aa, ipTM 0.543 (random)</title></circle>
+<circle cx='286.4' cy='206.4' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>BTG3: 252 aa, ipTM 0.456 (random)</title></circle>
+<circle cx='304.2' cy='208.0' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>GEMIN2: 280 aa, ipTM 0.453 (random)</title></circle>
+<circle cx='314.1' cy='260.0' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>PMS2P2: 297 aa, ipTM 0.347 (random)</title></circle>
+<circle cx='336.9' cy='298.2' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>ZNF488: 340 aa, ipTM 0.270 (random)</title></circle>
+<circle cx='345.2' cy='199.2' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>PCMTD1: 357 aa, ipTM 0.470 (random)</title></circle>
+<circle cx='350.3' cy='116.4' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>BGN: 368 aa, ipTM 0.638 (random)</title></circle>
+<circle cx='364.8' cy='206.7' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>RILP: 401 aa, ipTM 0.455 (random)</title></circle>
+<circle cx='369.3' cy='157.8' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>ADORA2A: 412 aa, ipTM 0.554 (random)</title></circle>
+<circle cx='376.5' cy='296.3' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>SPZ1: 430 aa, ipTM 0.273 (random)</title></circle>
+<circle cx='391.2' cy='245.3' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>SLC52A3: 469 aa, ipTM 0.377 (random)</title></circle>
+<circle cx='399.9' cy='354.9' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>SMTNL1: 494 aa, ipTM 0.155 (random)</title></circle>
+<circle cx='436.6' cy='297.0' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>SLC6A12: 614 aa, ipTM 0.272 (random)</title></circle>
+<circle cx='475.9' cy='334.4' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>GLIS3: 775 aa, ipTM 0.196 (random)</title></circle>
+<circle cx='481.9' cy='201.4' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>CPT1C: 803 aa, ipTM 0.466 (random)</title></circle>
+<circle cx='512.5' cy='178.3' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>IPO13: 963 aa, ipTM 0.513 (random)</title></circle>
+<circle cx='519.0' cy='233.9' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>TAOK1: 1001 aa, ipTM 0.400 (random)</title></circle>
+<circle cx='525.2' cy='264.5' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>BMPR2: 1038 aa, ipTM 0.338 (random)</title></circle>
+<circle cx='527.4' cy='294.2' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>FBXW10: 1052 aa, ipTM 0.278 (random)</title></circle>
+<circle cx='542.3' cy='183.9' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>CFAP251: 1149 aa, ipTM 0.501 (random)</title></circle>
+<circle cx='556.6' cy='286.7' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>IGFN1: 1251 aa, ipTM 0.293 (random)</title></circle>
+<circle cx='587.5' cy='295.2' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>ARHGAP5: 1502 aa, ipTM 0.276 (random)</title></circle>
+<circle cx='592.1' cy='280.8' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>ARHGEF12: 1544 aa, ipTM 0.305 (random)</title></circle>
+<circle cx='596.4' cy='252.3' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>SAMD9L: 1584 aa, ipTM 0.363 (random)</title></circle>
+<circle cx='623.3' cy='318.4' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>KMT2E: 1858 aa, ipTM 0.229 (random)</title></circle>
+<circle cx='627.6' cy='207.5' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>LRP4: 1905 aa, ipTM 0.454 (random)</title></circle>
+<circle cx='663.5' cy='313.0' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>SEC16A: 2357 aa, ipTM 0.240 (random)</title></circle>
+<circle cx='704.9' cy='215.9' r='5' fill='#aab4b0' fill-opacity='0.75' stroke='#aab4b0'><title>CELSR1: 3014 aa, ipTM 0.436 (random)</title></circle>
+<circle cx='253.2' cy='190.2' r='6' fill='#154734' stroke='#ffffff' stroke-width='0.8'><title>RAB7A: 207 aa, ipTM 0.489 (known partner)</title></circle>
+<circle cx='268.0' cy='215.5' r='6' fill='#154734' stroke='#ffffff' stroke-width='0.8'><title>ARL6IP6: 226 aa, ipTM 0.437 (known partner)</title></circle>
+<circle cx='308.9' cy='165.5' r='6' fill='#154734' stroke='#ffffff' stroke-width='0.8'><title>HMOX1: 288 aa, ipTM 0.539 (known partner)</title></circle>
+<circle cx='316.9' cy='225.2' r='6' fill='#154734' stroke='#ffffff' stroke-width='0.8'><title>STX17: 302 aa, ipTM 0.418 (known partner)</title></circle>
+<circle cx='328.8' cy='219.1' r='6' fill='#154734' stroke='#ffffff' stroke-width='0.8'><title>ALG5: 324 aa, ipTM 0.430 (known partner)</title></circle>
+<circle cx='365.6' cy='211.9' r='6' fill='#154734' stroke='#ffffff' stroke-width='0.8'><title>TRIM59: 403 aa, ipTM 0.445 (known partner)</title></circle>
+<circle cx='431.6' cy='256.0' r='6' fill='#154734' stroke='#ffffff' stroke-width='0.8'><title>VPS33A: 596 aa, ipTM 0.355 (known partner)</title></circle>
+<circle cx='437.4' cy='252.8' r='6' fill='#154734' stroke='#ffffff' stroke-width='0.8'><title>VPS33B: 617 aa, ipTM 0.362 (known partner)</title></circle>
+<circle cx='489.3' cy='195.9' r='6' fill='#154734' stroke='#ffffff' stroke-width='0.8'><title>VPS16: 839 aa, ipTM 0.477 (known partner)</title></circle>
+<circle cx='492.2' cy='276.4' r='6' fill='#154734' stroke='#ffffff' stroke-width='0.8'><title>VPS41: 854 aa, ipTM 0.314 (known partner)</title></circle>
+<circle cx='498.5' cy='212.2' r='6' fill='#154734' stroke='#ffffff' stroke-width='0.8'><title>VPS39: 886 aa, ipTM 0.444 (known partner)</title></circle>
+<circle cx='508.6' cy='273.4' r='6' fill='#154734' stroke='#ffffff' stroke-width='0.8'><title>VPS11: 941 aa, ipTM 0.320 (known partner)</title></circle>
+<circle cx='514.3' cy='249.4' r='6' fill='#154734' stroke='#ffffff' stroke-width='0.8'><title>VPS18: 973 aa, ipTM 0.369 (known partner)</title></circle>
+<text x='89.1' y='145.5' font-size='11.5' fill='#5f7a6c'>UQCRQ</text>
+<text x='124.6' y='93.3' font-size='11.5' fill='#5f7a6c'>UQCRHL</text>
+<text x='91.5' y='159.2' font-size='11.5' fill='#5f7a6c'>KCNE3</text>
+<text x='509.5' y='216.2' font-size='11.5' fill='#154734'>VPS39</text>
+<text x='672.5' y='329.0' font-size='11.5' fill='#5f7a6c'>SEC16A</text>
+<text x='401' y='404' text-anchor='middle' fill='#5f7a6c'>Partner length (residues, log scale)</text>
+<text x='18' y='229' text-anchor='middle' transform='rotate(-90 18 229)' fill='#5f7a6c'>ipTM</text>
+</svg>
