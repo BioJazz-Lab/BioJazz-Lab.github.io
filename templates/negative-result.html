@@ -1,0 +1,20 @@
+{#- A single negative-result report. -#}
+{% extends "base.html" %}
+{% block content %}
+<div class="max-w-3xl mx-auto">
+  <article class="prose max-w-none bj-report">
+    <p class="bj-eyebrow"><a href="{{ get_url(path='negative-results') }}/" style="text-decoration:none;">← Negative Results</a></p>
+    <h1>{{ page.title }}</h1>
+    {%- if page.extra.authors %}
+    <p class="bj-byline">{{ page.extra.authors }}</p>
+    {%- endif %}
+    <p class="bj-byline">
+      {{ page.date | date(format="%B %-d, %Y") }}
+      {%- if page.extra.version %} · {{ page.extra.version }}{% endif %}
+      {%- if page.extra.doi %} · DOI <a href="https://doi.org/{{ page.extra.doi }}">{{ page.extra.doi }}</a>{% endif %}
+      {%- if page.extra.license %} · {{ page.extra.license | safe }}{% endif %}
+    </p>
+    {{ page.content | safe }}
+  </article>
+</div>
+{% endblock %}
