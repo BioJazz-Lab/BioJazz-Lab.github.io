@@ -7,7 +7,7 @@ description = "Across 1,388 Boltz-2 co-folding predictions, neither ipTM nor ipS
 authors = "Song Feng · BioJazz Lab, Department of Biology, Baylor University"
 version = "Version 1"
 license = 'Released under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.'
-# doi = "10.xxxxx/yyyyy"   # uncomment once the DOI is registered
+doi = "10.5281/zenodo.24792317"
 +++
 
 ## Summary
@@ -598,11 +598,27 @@ that screen is worth its compute, and it decided against.
 
 ## Data and code
 
-1,388 completed Boltz-2 pair predictions across 21 independent GPU runs, covering
-four bait constructs and 48 human partners, on Baylor University's Kodiak
-cluster. Benchmark construction, job submission, collection and the ipSAE
-implementation are available on request and will be deposited alongside the DOI
-for this report.
+This report and everything behind it are archived at
+[doi:10.5281/zenodo.24792317](https://doi.org/10.5281/zenodo.24792317),
+released under CC BY 4.0. That DOI points at this version;
+[doi:10.5281/zenodo.24792316](https://doi.org/10.5281/zenodo.24792316)
+always resolves to the latest one. The deposit contains the report as a PDF, the vector
+source of Figure 1, three derived data tables covering all 48 partners, the
+unaggregated per-run result tables, and the ipSAE implementation together with
+the scripts that build each table and the figure.
+
+| File | Contents |
+| --- | --- |
+| `data/table_s1_main_benchmark_per_pair.csv` | 48 partners against the wild-type SARS-CoV-2 bait: ipTM (mean and sd over 3 runs), ipSAE, minimum inter-chain PAE, contact counts, and the fraction of inter-chain residue pairs below 10 Å |
+| `data/table_s2_cov2_vs_cov1.csv` | The same 48 partners against both baits in two replicates, with per-replicate and mean deltas; `complete_both_runs = 0` marks the 15 partners lost to out-of-memory failures |
+| `data/table_s3_constructs_B_C.csv` | ipTM for the trimmed constructs B and C, two replicates each |
+| `data/raw/` | The 13 unaggregated per-run tables and the two pair manifests, one row per prediction |
+| `code/` | `ipsae_boltz.py` and the three export scripts |
+
+The predictions themselves are 1,388 completed Boltz-2 pair runs across 21
+independent GPU jobs, covering four bait constructs and 48 human partners, on
+Baylor University's Kodiak cluster. The full structure and PAE outputs run to
+several hundred gigabytes and are not deposited; they are available on request.
 
 ## References
 
