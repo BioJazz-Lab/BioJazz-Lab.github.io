@@ -13,3 +13,6 @@ Claude outputs/
 
 # reference examples kept locally, not published
 examples/
+
+# private working files (grant text, etc.), not published
+misc/
