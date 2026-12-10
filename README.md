@@ -55,8 +55,14 @@ To link the new member's name in the publication list, add them to
 another page instead, for example
 `"smith": {"names": ["Jane Smith"], "url": "https://scholar.google.com/..."}`.
 
-**Add a publication.** Paste the BibTeX entry into
-`content/publications/feng.bib` and add a `labels = {Topic A, Topic B}` line.
+**Add a publication.** Start with a title, DOI, or paper link. Look up the
+publisher or preprint record to verify the citation and prepare the BibTeX entry.
+Read the abstract and, if needed, the full text. Choose tags for the paper’s
+main contributions using the lab’s [research themes](content/research/_index.md)
+and existing publication tags as a guide. Add a new tag when the paper introduces
+a distinct topic. Give each topic its own comma-separated label, for example
+`labels = {Protein structure, Protein design}` for a paper that addresses both.
+Save peer-reviewed entries in `content/publications/feng.bib`.
 Then run `python3 scripts/bib2json.py` to update `bib.json`. GitHub Actions
 also runs this before every build, so a commit that changes only the `.bib`
 file still updates the site.

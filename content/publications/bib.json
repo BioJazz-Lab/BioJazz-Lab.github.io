@@ -4,9 +4,11 @@
     "Metabolic modeling",
     "Modeling methods",
     "Multi-omics",
+    "Network evolution",
+    "PTMs",
     "Protein structure",
-    "Proteomics & PTMs",
-    "Signaling & network evolution",
+    "Proteomics",
+    "Signaling",
     "Software & tools"
   ],
   "bibs": [
@@ -17,7 +19,8 @@
       "cite": "Journal of Proteome Research, 25(6): 3159–3167",
       "doi": "10.1021/acs.jproteome.5c00782",
       "category": [
-        "Proteomics & PTMs",
+        "Proteomics",
+        "PTMs",
         "Protein structure"
       ],
       "bibtex": "@article{vonkaenel2026aggregation,\n  title = {Aggregation Methods for Quantifying PTM and Structural Changes in Bottom-Up Proteomics},\n  author = {VonKaenel, Erik D. and Rozum, Jordan C. and Zhang, Tong and Stratton, Kelly G. and Bramer, Lisa M. and Wiley, H. Steven and Qian, Wei-Jun and Sims, Amy C. and Melchior, John T. and Feng, Song},\n  journal = {Journal of Proteome Research},\n  year = {2026},\n  volume = {25},\n  number = {6},\n  pages = {3159–3167},\n  doi = {10.1021/acs.jproteome.5c00782}\n}"
@@ -29,7 +32,8 @@
       "cite": "NAR Genomics and Bioinformatics, 8(3): lqag073",
       "doi": "10.1093/nargab/lqag073",
       "category": [
-        "Proteomics & PTMs",
+        "Proteomics",
+        "PTMs",
         "Protein structure",
         "Software & tools"
       ],
@@ -53,7 +57,8 @@
       "cite": "Protein Science, 35(5): e70561",
       "doi": "10.1002/pro.70561",
       "category": [
-        "Proteomics & PTMs",
+        "Proteomics",
+        "PTMs",
         "Protein structure"
       ],
       "bibtex": "@article{kim2026opca,\n  title = {Thiol post-translational modifications modulate allosteric regulation of the OpcA–G6PDH complex through conformational gate control},\n  author = {Kim, Hoshin and Feng, Song and Bohutskyi, Pavlo and Li, Xiaolu and Mejia-Rodriguez, Daniel and Zhang, Tong and Qian, Wei-Jun and Cheung, Margaret S.},\n  journal = {Protein Science},\n  year = {2026},\n  volume = {35},\n  number = {5},\n  pages = {e70561},\n  doi = {10.1002/pro.70561}\n}"
@@ -65,7 +70,8 @@
       "cite": "Bioengineering, 12(1): 26",
       "doi": "10.3390/bioengineering12010026",
       "category": [
-        "Proteomics & PTMs",
+        "Proteomics",
+        "PTMs",
         "AI"
       ],
       "bibtex": "@article{kim2025aiptm,\n  title = {Artificial Intelligence Transforming Post-Translational Modification Research},\n  author = {Kim, Doo Nam and Yin, Tianzhixi and Zhang, Tong and Im, Alexandria K. and Cort, John R. and Rozum, Jordan C. and Pollock, David and Qian, Wei-Jun and Feng, Song},\n  journal = {Bioengineering},\n  year = {2025},\n  volume = {12},\n  number = {1},\n  pages = {26},\n  doi = {10.3390/bioengineering12010026}\n}"
@@ -124,8 +130,10 @@
       "cite": "Molecules, 28(3): 1143",
       "doi": "10.3390/molecules28031143",
       "category": [
-        "Proteomics & PTMs",
-        "Signaling & network evolution"
+        "Proteomics",
+        "PTMs",
+        "Signaling",
+        "Network evolution"
       ],
       "bibtex": "@article{dakup2023phosphorylation,\n  title = {Targeted Quantification of Protein Phosphorylation and Its Contributions towards Mathematical Modeling of Signaling Pathways},\n  author = {Dakup, Panshak P. and Feng, Song and Shi, Tujin and Jacobs, Jon M. and Wiley, H. Steven and Qian, Wei-Jun},\n  journal = {Molecules},\n  year = {2023},\n  volume = {28},\n  number = {3},\n  pages = {1143},\n  doi = {10.3390/molecules28031143}\n}"
     },
@@ -148,7 +156,8 @@
       "cite": "In Modeling Biomolecular Site Dynamics (Methods in Molecular Biology), pp. 315–339",
       "doi": "10.1007/978-1-4939-9102-0_15",
       "category": [
-        "Signaling & network evolution"
+        "Signaling",
+        "Network evolution"
       ],
       "bibtex": "@incollection{feng2019insilico,\n  title = {In Silico Evolution of Signaling Networks Using Rule-Based Models: Bistable Response Dynamics},\n  author = {Feng, Song and Soyer, Orkun S.},\n  booktitle = {Modeling Biomolecular Site Dynamics},\n  series = {Methods in Molecular Biology},\n  publisher = {Springer New York},\n  year = {2019},\n  pages = {315–339},\n  doi = {10.1007/978-1-4939-9102-0_15}\n}"
     },
@@ -159,7 +168,8 @@
       "cite": "Scientific Reports, 9(1): 1428",
       "doi": "10.1038/s41598-019-38763-9",
       "category": [
-        "Signaling & network evolution",
+        "Signaling",
+        "Network evolution",
         "Modeling methods"
       ],
       "bibtex": "@article{shirin2019autophagy,\n  title = {Prediction of Optimal Drug Schedules for Controlling Autophagy},\n  author = {Shirin, Afroza and Klickstein, Isaac S. and Feng, Song and Lin, Yen Ting and Hlavacek, William S. and Sorrentino, Francesco},\n  journal = {Scientific Reports},\n  year = {2019},\n  volume = {9},\n  number = {1},\n  pages = {1428},\n  doi = {10.1038/s41598-019-38763-9}\n}"
@@ -182,7 +192,8 @@
       "cite": "Journal of The Royal Society Interface, 13(123): 20160524",
       "doi": "10.1098/rsif.2016.0524",
       "category": [
-        "Signaling & network evolution"
+        "Signaling",
+        "Network evolution"
       ],
       "bibtex": "@article{feng2016multistability,\n  title = {Core signalling motif displaying multistability through multi-state enzymes},\n  author = {Feng, Song and Sáez, Meritxell and Wiuf, Carsten and Feliu, Elisenda and Soyer, Orkun S.},\n  journal = {Journal of The Royal Society Interface},\n  year = {2016},\n  volume = {13},\n  number = {123},\n  pages = {20160524},\n  doi = {10.1098/rsif.2016.0524}\n}"
     },
@@ -193,7 +204,8 @@
       "cite": "PLOS Computational Biology, 12(5): e1004918",
       "doi": "10.1371/journal.pcbi.1004918",
       "category": [
-        "Signaling & network evolution"
+        "Signaling",
+        "Network evolution"
       ],
       "bibtex": "@article{feng2016sequestration,\n  title = {Enzyme Sequestration as a Tuning Point in Controlling Response Dynamics of Signalling Networks},\n  author = {Feng, Song and Ollivier, Julien F. and Soyer, Orkun S.},\n  journal = {PLOS Computational Biology},\n  year = {2016},\n  volume = {12},\n  number = {5},\n  pages = {e1004918},\n  doi = {10.1371/journal.pcbi.1004918}\n}"
     },
@@ -204,7 +216,8 @@
       "cite": "Nucleic Acids Research, 43(19): e123",
       "doi": "10.1093/nar/gkv595",
       "category": [
-        "Signaling & network evolution",
+        "Signaling",
+        "Network evolution",
         "Software & tools"
       ],
       "bibtex": "@article{feng2015biojazz,\n  title = {BioJazz: in silico evolution of cellular networks with unbounded complexity using rule-based modeling},\n  author = {Feng, Song and Ollivier, Julien F. and Swain, Peter S. and Soyer, Orkun S.},\n  journal = {Nucleic Acids Research},\n  year = {2015},\n  volume = {43},\n  number = {19},\n  pages = {e123},\n  doi = {10.1093/nar/gkv595}\n}"
